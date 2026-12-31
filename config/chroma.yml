@@ -1,0 +1,8 @@
+collection_name: zhisaotong
+persist_directory: .local/chroma
+chunk_size: 200
+chunk_overlap: 20
+separators: ["\n\n", "\n", "。", " ", ""]
+k: 3
+data_path: data
+allow_knowledge_file_type: [".txt", ".pdf"]

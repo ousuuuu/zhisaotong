@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+.DS_Store
+.streamlit/secrets.toml
+logs/
+*.log
+.local/
+chroma_db*/
+*.sqlite*
+md5*.text
